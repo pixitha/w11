@@ -75,9 +75,7 @@ the top-level directories are
 
 The original W11 project is maintained at [wfjm/w11](https://github.com/wfjm/w11).
 This repository is an independent fork for macOS support and ongoing
-portability work; it is not an official upstream release. The older
-[freecores/w11](https://github.com/freecores/w11) snapshot is unrelated to this
-fork and is [outdated](https://github.com/freecores/w11/issues/1).
+portability work; it is not an official upstream release.
 
 ### License
 This project is released under the 
