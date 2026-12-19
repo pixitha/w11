@@ -9,6 +9,8 @@
 // 2014-11-02   600   0.1    First draft (re-organize PacketBuf for rlink v4)
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class RlinkPacketBuf.
 */

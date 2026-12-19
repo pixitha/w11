@@ -8,6 +8,8 @@
 // 2013-01-14   475   0.5    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class RtclAttnShuttle.
 */

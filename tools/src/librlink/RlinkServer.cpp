@@ -29,6 +29,7 @@
   \brief   Implemenation of RlinkServer.
 */
 
+#include <cstdint>
 #include <unistd.h>
 
 #include <functional>

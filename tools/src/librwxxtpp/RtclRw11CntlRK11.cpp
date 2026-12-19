@@ -15,6 +15,8 @@
   \brief   Implemenation of RtclRw11CntlRK11.
 */
 
+#include <cstdint>
+
 #include "librtcltools/RtclNameSet.hpp"
 
 #include "RtclRw11CntlRK11.hpp"

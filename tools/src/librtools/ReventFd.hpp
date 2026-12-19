@@ -18,6 +18,8 @@
 #ifndef included_Retro_ReventFd
 #define included_Retro_ReventFd 1
 
+#include <cstdint>
+
 #ifdef __APPLE__
 #include <atomic>
 #endif

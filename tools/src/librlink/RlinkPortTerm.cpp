@@ -25,6 +25,7 @@
   \brief   Implemenation of RlinkPortTerm.
 */
 
+#include <cstdint>
 #include <sys/types.h>
 #include <sys/stat.h>
 #include <fcntl.h>

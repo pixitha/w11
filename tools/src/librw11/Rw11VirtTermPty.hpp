@@ -17,6 +17,8 @@
 #ifndef included_Retro_Rw11VirtTermPty
 #define included_Retro_Rw11VirtTermPty 1
 
+#include <cstdint>
+
 #include <poll.h>
 
 #include "Rw11VirtTerm.hpp"

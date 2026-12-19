@@ -17,6 +17,8 @@
 #ifndef included_Retro_Rw11RdmaDisk
 #define included_Retro_Rw11RdmaDisk 1
 
+#include <cstdint>
+
 #include <vector>
 
 #include "Rw11Rdma.hpp"

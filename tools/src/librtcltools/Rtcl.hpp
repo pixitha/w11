@@ -19,6 +19,8 @@
 #ifndef included_Retro_Rtcl
 #define included_Retro_Rtcl 1
 
+#include <cstdint>
+
 #include "tcl.h"
 
 #include <cstddef>

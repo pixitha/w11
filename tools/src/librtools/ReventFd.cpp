@@ -14,6 +14,7 @@
   \brief   Implemenation of class ReventFd.
 */
 
+#include <cstdint>
 #include <errno.h>
 #include <fcntl.h>
 #include <poll.h>

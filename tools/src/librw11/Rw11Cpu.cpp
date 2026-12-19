@@ -47,6 +47,7 @@
   \brief   Implemenation of Rw11Cpu.
 */
 
+#include <cstdint>
 #include <stdlib.h>
 #include <fcntl.h>
 #include <errno.h>

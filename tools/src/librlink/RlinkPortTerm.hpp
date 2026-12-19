@@ -19,6 +19,8 @@
 #ifndef included_Retro_RlinkPortTerm
 #define included_Retro_RlinkPortTerm 1
 
+#include <cstdint>
+
 #include <vector>
 #include <termios.h>
 

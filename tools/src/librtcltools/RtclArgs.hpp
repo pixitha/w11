@@ -27,6 +27,8 @@
 #ifndef included_Retro_RtclArgs
 #define included_Retro_RtclArgs 1
 
+#include <cstdint>
+
 #include "tcl.h"
 
 #include <cstddef>

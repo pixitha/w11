@@ -17,6 +17,8 @@
   \brief   Implemenation of Rw11Cntl.
 */
 
+#include <cstdint>
+
 #include "librtools/RosFill.hpp"
 #include "librtools/RosPrintf.hpp"
 #include "librtools/Rexception.hpp"

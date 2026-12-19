@@ -12,6 +12,8 @@
   \brief   Implemenation of RethTools .
 */
 
+#include <cstdint>
+
 #include "librtools/RosPrintBvi.hpp"
 #include "librtools/RosPrintf.hpp"
 

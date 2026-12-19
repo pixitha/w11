@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11VirtStream
 #define included_Retro_Rw11VirtStream 1
 
+#include <cstdint>
+
 #include <stdio.h>
 
 #include <memory>

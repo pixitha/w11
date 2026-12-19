@@ -11,6 +11,7 @@
   \brief   Implemenation of Rw11VirtDiskBuffer.
 */
 
+#include <cstdint>
 #include <string.h>
 
 #include "Rw11VirtDiskBuffer.hpp"

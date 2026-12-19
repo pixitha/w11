@@ -21,6 +21,8 @@
 #ifndef included_Retro_Rw11VirtDisk
 #define included_Retro_Rw11VirtDisk 1
 
+#include <cstdint>
+
 #include <string>
 #include <memory>
 

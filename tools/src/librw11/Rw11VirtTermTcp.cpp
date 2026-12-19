@@ -26,6 +26,7 @@
   \brief   Implemenation of Rw11VirtTermTcp.
 */
 
+#include <cstdint>
 #include <sys/types.h>
 #include <sys/socket.h>
 #include <netdb.h>

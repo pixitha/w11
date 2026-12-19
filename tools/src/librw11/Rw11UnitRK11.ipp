@@ -12,6 +12,8 @@
   \brief   Implemenation (inline) of Rw11UnitRK11.
 */
 
+#include <cstdint>
+
 #include "Rw11UnitRK11.hpp"
 
 /*!

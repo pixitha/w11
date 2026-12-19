@@ -17,6 +17,8 @@
 #ifndef included_Retro_Rw11VirtDiskOver
 #define included_Retro_Rw11VirtDiskOver 1
 
+#include <cstdint>
+
 #include <map>
 
 #include "Rw11VirtDiskBuffer.hpp"

@@ -25,6 +25,7 @@
   \brief   Implemenation of class RtclRlinkServer.
  */
 
+#include <cstdint>
 #include <ctype.h>
 
 #include <stdexcept>

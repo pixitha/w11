@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11CntlRL11
 #define included_Retro_Rw11CntlRL11 1
 
+#include <cstdint>
+
 #include "Rw11CntlBase.hpp"
 #include "Rw11UnitRL11.hpp"
 #include "Rw11RdmaDisk.hpp"

@@ -21,6 +21,8 @@
 #ifndef included_Retro_RtclRlinkPort
 #define included_Retro_RtclRlinkPort 1
 
+#include <cstdint>
+
 #include <cstddef>
 #include <string>
 #include <memory>

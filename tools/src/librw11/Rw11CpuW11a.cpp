@@ -14,6 +14,8 @@
   \brief   Implemenation of Rw11CpuW11a.
 */
 
+#include <cstdint>
+
 #include "librtools/RosFill.hpp"
 
 #include "Rw11CpuW11a.hpp"

@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11CntlDEUNA
 #define included_Retro_Rw11CntlDEUNA 1
 
+#include <cstdint>
+
 #include <deque>
 #include <random>
 

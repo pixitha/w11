@@ -9,6 +9,8 @@
 // 2013-02-23   492   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class RlinkContext.
 */

@@ -19,6 +19,8 @@
 #ifndef included_Retro_Rw11VirtTerm
 #define included_Retro_Rw11VirtTerm 1
 
+#include <cstdint>
+
 #include <memory>
 #include <functional>
 

@@ -27,6 +27,7 @@
   \brief   Implemenation of Rw11CntlDEUNA.
 */
 
+#include <cstdint>
 #include <string.h>
 #include <fcntl.h>
 #include <unistd.h>

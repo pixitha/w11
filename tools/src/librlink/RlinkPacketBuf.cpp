@@ -19,6 +19,8 @@
   \brief   Implemenation of class RlinkPacketBuf.
  */
 
+#include <cstdint>
+
 #include "RlinkPacketBuf.hpp"
 
 #include "librtools/RosFill.hpp"

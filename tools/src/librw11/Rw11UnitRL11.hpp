@@ -16,6 +16,8 @@
 #ifndef included_Retro_Rw11UnitRL11
 #define included_Retro_Rw11UnitRL11 1
 
+#include <cstdint>
+
 #include "Rw11UnitDiskBase.hpp"
 
 namespace Retro {

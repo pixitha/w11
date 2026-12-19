@@ -27,6 +27,7 @@
   \brief   Implemenation of Rw11CntlPC11.
 */
 
+#include <cstdint>
 #include <functional>
 #include <algorithm>
 #include <vector>

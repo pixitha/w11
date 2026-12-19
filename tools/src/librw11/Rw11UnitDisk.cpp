@@ -16,6 +16,8 @@
   \brief   Implemenation of Rw11UnitDisk.
 */
 
+#include <cstdint>
+
 #include "librtools/Rexception.hpp"
 #include "librtools/RosFill.hpp"
 #include "librtools/RosPrintf.hpp"

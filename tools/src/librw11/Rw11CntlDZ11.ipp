@@ -7,6 +7,8 @@
 // 2019-05-04  1146   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11CntlDZ11.
 */

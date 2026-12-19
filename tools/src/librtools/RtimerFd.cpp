@@ -14,6 +14,7 @@
   \brief   Implemenation of class RtimerFd.
 */
 
+#include <cstdint>
 #include <errno.h>
 #include <unistd.h>
 #ifdef __APPLE__

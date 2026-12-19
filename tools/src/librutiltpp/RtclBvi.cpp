@@ -15,6 +15,7 @@
   \brief   Implemenation of RtclBvi.
 */
 
+#include <cstdint>
 #include <ctype.h>
 #include <stdlib.h>
 #include <string.h>

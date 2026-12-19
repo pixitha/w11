@@ -17,6 +17,8 @@
   \brief   Implemenation of Rw11VirtTapeTap.
 */
 
+#include <cstdint>
+
 #include "librtools/RosFill.hpp"
 #include "librtools/RosPrintf.hpp"
 #include "librtools/Rtools.hpp"

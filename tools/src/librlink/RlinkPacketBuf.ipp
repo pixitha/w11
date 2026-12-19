@@ -10,6 +10,8 @@
 // 2011-03-05   366   0.1    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class RlinkPacketBuf.
 */

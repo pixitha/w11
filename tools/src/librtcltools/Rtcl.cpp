@@ -17,6 +17,8 @@
   \brief   Implemenation of Rtcl.
 */
 
+#include <cstdint>
+
 #include "Rtcl.hpp"
 
 using namespace std;

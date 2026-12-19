@@ -60,6 +60,7 @@
   \brief   Implemenation of RtclRw11Cpu.
 */
 
+#include <cstdint>
 #include <unistd.h>
 #include <errno.h>
 #include <stdio.h>

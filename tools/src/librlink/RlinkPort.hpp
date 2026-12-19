@@ -30,6 +30,8 @@
 #ifndef included_Retro_RlinkPort
 #define included_Retro_RlinkPort 1
 
+#include <cstdint>
+
 #include <string>
 #include <map>
 #include <memory>

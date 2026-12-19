@@ -11,6 +11,8 @@
   \brief   Implemenation of Rbits .
 */
 
+#include <cstdint>
+
 #include "Rbits.hpp"
 
 // all definitions in namespace Retro

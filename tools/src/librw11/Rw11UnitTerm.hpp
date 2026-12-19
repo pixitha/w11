@@ -21,6 +21,8 @@
 #ifndef included_Retro_Rw11UnitTerm
 #define included_Retro_Rw11UnitTerm 1
 
+#include <cstdint>
+
 #include <iostream>
 #include <fstream>
 #include <deque>

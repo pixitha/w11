@@ -19,6 +19,8 @@
 #ifndef included_Retro_Rw11CntlTM11
 #define included_Retro_Rw11CntlTM11 1
 
+#include <cstdint>
+
 #include "Rw11CntlBase.hpp"
 #include "Rw11UnitTM11.hpp"
 #include "Rw11Rdma.hpp"

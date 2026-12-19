@@ -9,6 +9,8 @@
 // 2014-11-08   602   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class RlinkCrc16.
 */

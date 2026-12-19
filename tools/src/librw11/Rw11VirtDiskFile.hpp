@@ -19,6 +19,8 @@
 #ifndef included_Retro_Rw11VirtDiskFile
 #define included_Retro_Rw11VirtDiskFile 1
 
+#include <cstdint>
+
 #include "librtools/RfileFd.hpp"
 
 #include "Rw11VirtDisk.hpp"

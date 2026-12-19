@@ -26,6 +26,7 @@
 */
 
 //debug
+#include <cstdint>
 #include <iostream>
 
 #include <ctype.h>

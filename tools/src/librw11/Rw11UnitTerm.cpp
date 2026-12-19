@@ -21,6 +21,7 @@
   \brief   Implemenation of Rw11UnitTerm.
 */
 
+#include <cstdint>
 #include <functional>
 
 #include "librtools/RparseUrl.hpp"

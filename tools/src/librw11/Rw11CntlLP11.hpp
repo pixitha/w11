@@ -21,6 +21,8 @@
 #ifndef included_Retro_Rw11CntlLP11
 #define included_Retro_Rw11CntlLP11 1
 
+#include <cstdint>
+
 #include "Rw11CntlBase.hpp"
 #include "Rw11UnitLP11.hpp"
 

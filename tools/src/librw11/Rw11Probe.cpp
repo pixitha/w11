@@ -15,6 +15,8 @@
   \brief   Implemenation of Rw11Probe.
 */
 
+#include <cstdint>
+
 #include "librtools/RosFill.hpp"
 #include "librtools/RosPrintf.hpp"
 
