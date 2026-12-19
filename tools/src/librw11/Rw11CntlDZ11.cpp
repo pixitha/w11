@@ -12,6 +12,7 @@
   \brief   Implemenation of Rw11CntlDZ11.
 */
 
+#include <cstdint>
 #include <functional>
 #include <algorithm>
 

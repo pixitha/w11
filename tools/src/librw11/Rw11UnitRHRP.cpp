@@ -14,6 +14,8 @@
   \brief   Implemenation of Rw11UnitRHRP.
 */
 
+#include <cstdint>
+
 #include "librtools/Rexception.hpp"
 #include "librtools/RosFill.hpp"
 #include "Rw11CntlRHRP.hpp"

@@ -13,6 +13,7 @@
   \brief   Implemenation of RethTools .
 */
 
+#include <cstdint>
 #include <sstream>
 
 #include "librtools/Rexception.hpp"

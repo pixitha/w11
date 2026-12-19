@@ -23,6 +23,7 @@
   \brief FIXME_docs
 */
 
+#include <cstdint>
 #include <functional>
 
 #include "librtcltools/Rtcl.hpp"

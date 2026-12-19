@@ -25,6 +25,8 @@
 #ifndef included_Retro_Rw11Cntl
 #define included_Retro_Rw11Cntl 1
 
+#include <cstdint>
+
 #include <string>
 
 #include "librtools/Rstats.hpp"

@@ -17,6 +17,8 @@
 #ifndef included_Retro_Rw11UnitTape
 #define included_Retro_Rw11UnitTape 1
 
+#include <cstdint>
+
 #include "Rw11VirtTape.hpp"
 
 #include "Rw11UnitVirt.hpp"

@@ -19,6 +19,7 @@
   \brief   Implemenation of class RlinkPacketBuf.
  */
 
+#include <cstdint>
 #include <sys/time.h>
 
 #include "RlinkPacketBufSnd.hpp"

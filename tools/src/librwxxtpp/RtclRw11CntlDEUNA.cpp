@@ -16,6 +16,7 @@
   \brief   Implemenation of RtclRw11CntlDEUNA.
 */
 
+#include <cstdint>
 #include <sstream>
 #include <functional>
 

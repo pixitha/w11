@@ -29,6 +29,7 @@
   \brief   Implemenation of RlinkPort.
 */
 
+#include <cstdint>
 #include <errno.h>
 #include <unistd.h>
 #include <poll.h>

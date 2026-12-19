@@ -27,6 +27,7 @@
   \brief   Implemenation of class RtclRlinkPort.
  */
 
+#include <cstdint>
 #include <ctype.h>
 
 #include <iostream>

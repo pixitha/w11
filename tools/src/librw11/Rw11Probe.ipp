@@ -7,6 +7,8 @@
 // 2017-02-04   848   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11Probe.
 */

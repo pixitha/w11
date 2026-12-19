@@ -24,6 +24,7 @@
   \brief   Implemenation of class RlinkCommandList.
  */
 
+#include <cstdint>
 #include <string>
 
 #include "RlinkCommandList.hpp"

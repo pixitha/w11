@@ -11,6 +11,8 @@
 // 2011-01-15   355   0.1    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class RlinkCommandExpect.
 */

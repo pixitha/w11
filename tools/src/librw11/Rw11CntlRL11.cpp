@@ -27,6 +27,7 @@
   \brief   Implemenation of Rw11CntlRL11.
 */
 
+#include <cstdint>
 #include <functional>
 
 #include "librtools/RosFill.hpp"

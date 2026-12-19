@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11Probe
 #define included_Retro_Rw11Probe 1
 
+#include <cstdint>
+
 namespace Retro {
 
   struct Rw11Probe {

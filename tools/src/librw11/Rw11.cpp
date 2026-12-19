@@ -18,6 +18,7 @@
   \brief   Implemenation of Rw11.
 */
 
+#include <cstdint>
 #include <functional>
 
 #include "librtools/Rexception.hpp"

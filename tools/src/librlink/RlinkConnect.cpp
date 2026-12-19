@@ -44,6 +44,7 @@
   \brief   Implemenation of RlinkConnect.
 */
 
+#include <cstdint>
 #include <iostream>
 
 #include "RlinkPortFactory.hpp"

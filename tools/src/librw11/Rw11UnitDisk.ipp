@@ -10,6 +10,8 @@
 // 2013-02-19   490   0.1    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11UnitDisk.
 */

@@ -18,6 +18,8 @@
   \brief   Implemenation of Rw11VirtDiskFile.
 */
 
+#include <cstdint>
+
 #include "librtools/RosFill.hpp"
 
 #include "Rw11VirtDiskFile.hpp"

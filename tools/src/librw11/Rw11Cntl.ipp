@@ -10,6 +10,8 @@
 // 2013-02-05   483   0.1    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11Cntl.
 */

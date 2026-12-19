@@ -21,6 +21,8 @@
 #ifndef included_Retro_RtclRw11Cpu
 #define included_Retro_RtclRw11Cpu 1
 
+#include <cstdint>
+
 #include <cstddef>
 #include <string>
 

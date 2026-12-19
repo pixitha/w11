@@ -17,6 +17,8 @@
 #ifndef included_Retro_Rw11VirtDiskRam
 #define included_Retro_Rw11VirtDiskRam 1
 
+#include <cstdint>
+
 #include <map>
 
 #include "Rw11VirtDiskBuffer.hpp"

@@ -21,6 +21,8 @@
 #ifndef included_Retro_RtclRlinkConnect
 #define included_Retro_RtclRlinkConnect 1
 
+#include <cstdint>
+
 #include <cstddef>
 #include <string>
 

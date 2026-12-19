@@ -27,6 +27,7 @@
  */
 
 // debug
+#include <cstdint>
 #include <iostream>
 #include <sstream>
 

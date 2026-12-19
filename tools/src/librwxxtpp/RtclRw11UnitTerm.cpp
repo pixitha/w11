@@ -18,6 +18,7 @@
   \brief   Implemenation of RtclRw11UnitTerm.
 */
 
+#include <cstdint>
 #include <functional>
 
 #include "RtclRw11UnitTerm.hpp"

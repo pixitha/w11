@@ -17,6 +17,7 @@
   \brief   Implemenation of Rstats .
 */
 
+#include <cstdint>
 #include <algorithm>
 
 #include "Rstats.hpp"

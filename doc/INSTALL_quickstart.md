@@ -18,7 +18,7 @@ look at the source code see
 First all required software must be installed
 - clone the w11 project, essentially
 
-      git clone https://github.com/wfjm/w11
+      git clone https://github.com/pixitha/w11.git
 
   for details see [INSTALL#download](INSTALL.md#user-content-download).
 

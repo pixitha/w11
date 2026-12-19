@@ -25,6 +25,7 @@ SOFILE     = lib$(SONAME).so
 SOFILEV    = lib$(SONAME).so.$(SOMAJV)
 SOFILEVV   = lib$(SONAME).so.$(SOMAJV).$(SOMINV)
 AFILE      = lib$(SONAME).a
+UNAME_S    = $(shell uname -s)
 #
 .PHONY : libs
 libs : $(SOPATH)/$(AFILE) $(SOPATH)/$(SOFILEVV) 
@@ -33,8 +34,13 @@ libs : $(SOPATH)/$(AFILE) $(SOPATH)/$(SOFILEVV)
 #
 $(SOPATH)/$(SOFILEVV) : $(OBJ_all)
 	if [ ! -d $(SOPATH) ]; then mkdir -p $(SOPATH); fi
+ifeq ($(UNAME_S),Darwin)
+	$(CXX) -dynamiclib -Wl,-install_name,@rpath/$(SOFILEVV) -Wl,-rpath,@loader_path -o $(SOPATH)/$(SOFILEVV) \
+		$(OBJ_all) $(LDLIBS)
+else
 	$(CXX) -shared -Wl,-soname,$(SOFILEV) -o $(SOPATH)/$(SOFILEVV) \
 		$(OBJ_all) $(LDLIBS)
+endif
 	(cd $(SOPATH); rm -f $(SOFILE)   $(SOFILEV))
 	(cd $(SOPATH); ln -s $(SOFILEVV) $(SOFILEV))
 	(cd $(SOPATH); ln -s $(SOFILEV)  $(SOFILE))
@@ -43,5 +49,9 @@ $(SOPATH)/$(SOFILEVV) : $(OBJ_all)
 #
 $(SOPATH)/$(AFILE) : $(OBJ_all)
 	if [ ! -d $(SOPATH) ]; then mkdir -p $(SOPATH); fi
+ifeq ($(UNAME_S),Darwin)
+	ar -scrv $(SOPATH)/$(AFILE) $?
+else
 	ar -scrUuv $(SOPATH)/$(AFILE) $?
+endif
 #

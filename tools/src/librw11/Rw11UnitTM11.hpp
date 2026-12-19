@@ -16,6 +16,8 @@
 #ifndef included_Retro_Rw11UnitTM11
 #define included_Retro_Rw11UnitTM11 1
 
+#include <cstdint>
+
 #include "Rw11UnitTapeBase.hpp"
 
 namespace Retro {

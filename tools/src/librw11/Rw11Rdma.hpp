@@ -21,6 +21,8 @@
 #ifndef included_Retro_Rw11Rdma
 #define included_Retro_Rw11Rdma 1
 
+#include <cstdint>
+
 #include <functional>
 
 #include "librtools/Rstats.hpp"

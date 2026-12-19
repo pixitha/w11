@@ -8,6 +8,8 @@
 // 2017-02-25   856   0.5    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11CntlDEUNA.
 */

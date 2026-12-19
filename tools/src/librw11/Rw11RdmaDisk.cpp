@@ -13,6 +13,8 @@
   \brief   Implemenation of Rw11RdmaDisk.
 */
 
+#include <cstdint>
+
 #include "librtools/RosFill.hpp"
 #include "librtools/RosPrintf.hpp"
 #include "librtools/Rexception.hpp"

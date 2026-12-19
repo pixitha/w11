@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11VirtTapeTap
 #define included_Retro_Rw11VirtTapeTap 1
 
+#include <cstdint>
+
 #include "librtools/RfileFd.hpp"
 
 #include "Rw11VirtTape.hpp"

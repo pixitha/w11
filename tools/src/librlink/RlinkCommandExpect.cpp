@@ -18,6 +18,7 @@
  */
 
 // debug
+#include <cstdint>
 #include <iostream>
 
 #include <algorithm>

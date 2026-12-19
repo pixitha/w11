@@ -17,6 +17,8 @@
 // 2013-01-27   478   0.1    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11Cpu.
 */

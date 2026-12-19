@@ -14,6 +14,8 @@
   \brief   Implemenation of RtclRw11CntlRHRP.
 */
 
+#include <cstdint>
+
 #include "librtcltools/RtclNameSet.hpp"
 
 #include "RtclRw11CntlRHRP.hpp"

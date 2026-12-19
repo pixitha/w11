@@ -14,6 +14,7 @@
   \brief   Implemenation of RethBuf.
 */
 
+#include <cstdint>
 #include <stdlib.h>
 #include <unistd.h>
 

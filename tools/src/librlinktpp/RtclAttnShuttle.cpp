@@ -20,6 +20,7 @@
   \brief   Implemenation of class RtclAttnShuttle.
  */
 
+#include <cstdint>
 #include <unistd.h>
 #include <errno.h>
 

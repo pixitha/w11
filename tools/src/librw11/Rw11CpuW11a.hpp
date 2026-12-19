@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11CpuW11a
 #define included_Retro_Rw11CpuW11a 1
 
+#include <cstdint>
+
 #include "Rw11Cpu.hpp"
 
 namespace Retro {

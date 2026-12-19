@@ -20,6 +20,8 @@
 #ifndef included_Retro_Rw11VirtTape
 #define included_Retro_Rw11VirtTape 1
 
+#include <cstdint>
+
 #include <memory>
 
 #include "Rw11Virt.hpp"

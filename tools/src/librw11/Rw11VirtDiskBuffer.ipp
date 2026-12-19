@@ -7,6 +7,8 @@
 // 2017-03-10   859   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rw11VirtDiskBuffer.
 */
@@ -17,7 +19,7 @@ namespace Retro {
 //------------------------------------------+-----------------------------------
 //! FIXME_docs
 
-inline size_t Rw11VirtDiskBuffer::BlockSize() const
+inline std::size_t Rw11VirtDiskBuffer::BlockSize() const
 {
   return fBuf.size();
 }

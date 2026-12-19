@@ -15,6 +15,8 @@
   \brief   Implemenation of Rw11UnitStream.
 */
 
+#include <cstdint>
+
 #include "librtools/Rexception.hpp"
 
 #include "Rw11UnitStream.hpp"

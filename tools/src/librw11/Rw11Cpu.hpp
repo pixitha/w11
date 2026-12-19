@@ -42,6 +42,8 @@
 #ifndef included_Retro_Rw11Cpu
 #define included_Retro_Rw11Cpu 1
 
+#include <cstdint>
+
 #include <string>
 #include <vector>
 #include <memory>

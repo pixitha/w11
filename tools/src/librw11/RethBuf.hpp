@@ -19,6 +19,8 @@
 #ifndef included_Retro_RethBuf
 #define included_Retro_RethBuf 1
 
+#include <cstdint>
+
 #include <memory>
 #include <string>
 

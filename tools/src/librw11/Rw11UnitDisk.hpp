@@ -19,6 +19,8 @@
 #ifndef included_Retro_Rw11UnitDisk
 #define included_Retro_Rw11UnitDisk 1
 
+#include <cstdint>
+
 #include "Rw11VirtDisk.hpp"
 
 #include "Rw11UnitVirt.hpp"

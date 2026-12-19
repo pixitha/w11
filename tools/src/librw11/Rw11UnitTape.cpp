@@ -15,6 +15,8 @@
   \brief   Implemenation of Rw11UnitTape.
 */
 
+#include <cstdint>
+
 #include "librtools/Rexception.hpp"
 
 #include "librtools/RosFill.hpp"

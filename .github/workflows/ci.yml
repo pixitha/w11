@@ -5,6 +5,27 @@
 name: ci
 on: [push,workflow_dispatch]
 jobs:
+  gcc13-build:
+    runs-on: ubuntu-24.04
+    env:
+      CC: gcc-13
+      CXX: g++-13
+      RETROBASE: ${{ github.workspace }}
+      TCLINC: /usr/include/tcl8.6
+      TCLLIB: /usr/lib/x86_64-linux-gnu
+      TCLLIBNAME: tcl8.6
+    steps:
+    - uses: actions/checkout@v3
+    - name: install build dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y \
+          g++-13 \
+          libusb-1.0-0-dev \
+          tcl8.6-dev
+    - name: build support libraries with GCC 13
+      run: make -j 2 -C tools/src
+
   ci:
     runs-on: ${{ matrix.os }}
     strategy:

@@ -26,10 +26,12 @@
   \brief   Implemenation of Rw11VirtTermTcp.
 */
 
+#include <cstdint>
 #include <sys/types.h>
 #include <sys/socket.h>
 #include <netdb.h>
 #include <unistd.h>
+#include <fcntl.h>
 
 #include <sstream>
 #include <functional>
@@ -141,9 +143,16 @@ bool Rw11VirtTermTcp::Open(const std::string& url, RerrMsg& emsg)
     return false;
   }
 
-  int fd = socket(AF_INET, SOCK_STREAM|SOCK_NONBLOCK, pe->p_proto);
+  int fd = socket(AF_INET, SOCK_STREAM, pe->p_proto);
   if (fd < 0) {
     emsg.InitErrno("Rw11VirtTermTcp::Open","socket() failed: ", errno);
+    return false;
+  }
+
+  int flags = ::fcntl(fd, F_GETFL, 0);
+  if (flags < 0 || ::fcntl(fd, F_SETFL, flags | O_NONBLOCK) < 0) {
+    emsg.InitErrno("Rw11VirtTermTcp::Open", "fcntl() failed: ", errno);
+    ::close(fd);
     return false;
   }
 

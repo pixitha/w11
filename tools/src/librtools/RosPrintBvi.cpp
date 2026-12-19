@@ -14,6 +14,8 @@
   \brief   Implemenation of RosPrintBvi .
 */
 
+#include <cstdint>
+
 #include "RosPrintBvi.hpp"
 
 #include "Rexception.hpp"

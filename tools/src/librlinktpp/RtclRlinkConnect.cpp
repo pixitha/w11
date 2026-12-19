@@ -49,6 +49,7 @@
   \brief   Implemenation of class RtclRlinkConnect.
  */
 
+#include <cstdint>
 #include <ctype.h>
 
 #include <iostream>

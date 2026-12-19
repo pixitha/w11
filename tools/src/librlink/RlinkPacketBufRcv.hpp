@@ -21,6 +21,8 @@
 #ifndef included_Retro_RlinkPacketBufRcv
 #define included_Retro_RlinkPacketBufRcv 1
 
+#include <cstdint>
+
 #include "RlinkPacketBuf.hpp"
 #include "RlinkPort.hpp"
 

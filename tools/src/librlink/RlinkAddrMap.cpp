@@ -16,6 +16,7 @@
   \brief   Implemenation of class RlinkAddrMap.
  */
 
+#include <cstdint>
 #include <algorithm>
 
 #include "RlinkAddrMap.hpp"

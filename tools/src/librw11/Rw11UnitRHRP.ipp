@@ -12,6 +12,8 @@
   \brief   Implemenation (inline) of Rw11UnitRHRP.
 */
 
+#include <cstdint>
+
 #include "Rw11UnitRHRP.hpp"
 
 /*!

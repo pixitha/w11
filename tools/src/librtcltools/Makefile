@@ -24,6 +24,9 @@ include ../checkpath_cpp.mk
 #
 INCLFLAGS  = -I${RETROBASE}/tools/src -I${TCLINC}
 LDLIBS     = -L${RETROBASE}/tools/lib -lrtools
+ifeq ($(shell uname -s),Darwin)
+LDLIBS    += -L${TCLLIB} -l${TCLLIBNAME}
+endif
 #
 # Object files to be included
 #

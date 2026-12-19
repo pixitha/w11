@@ -20,6 +20,7 @@
   \brief   Implemenation of class RtclRw11.
  */
 
+#include <cstdint>
 #include <ctype.h>
 
 #include <iostream>

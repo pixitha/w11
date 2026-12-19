@@ -17,6 +17,7 @@
 /*!
   \brief   Implemenation of Rw11VirtStream.
 */
+#include <cstdint>
 #include <memory>
 
 #include "librtools/Rtools.hpp"

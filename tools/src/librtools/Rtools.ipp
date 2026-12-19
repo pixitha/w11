@@ -7,6 +7,8 @@
 // 2017-02-11   850   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of Rtools.
 */

@@ -21,6 +21,8 @@
 #ifndef included_Retro_Rw11CntlRK11
 #define included_Retro_Rw11CntlRK11 1
 
+#include <cstdint>
+
 #include "Rw11CntlBase.hpp"
 #include "Rw11UnitRK11.hpp"
 #include "Rw11RdmaDisk.hpp"

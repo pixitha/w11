@@ -4,6 +4,7 @@
   
 - [Download](#user-content-download)
 - [System requirements](#user-content-sysreq)
+- [macOS support](INSTALL_macos.md)
 - [Set up environment variables](#user-content-envvar)
 - [Compile UNISIM/UNIMACRO/SIMPRIM libraries for GHDL](#user-content-ghdl-lib)
 - [Compile and install the support software](#user-content-build-tools)
@@ -22,7 +23,7 @@ working directory with the name represented as `<install-dir>`
 
 - to download the repository
 
-        git clone https://github.com/wfjm/w11
+        git clone https://github.com/pixitha/w11.git
 
 - use the latest snapshop under `master`
 
@@ -44,6 +45,8 @@ Prior to October 2016, the project was maintained on
 [OpenCores](http://opencores.org) as project
 [w11](http://opencores.org/project,w11). In October 2016 the repository was
 [moved from OpenCores to GitHub](https://wfjm.github.io/blogs/w11/2016-12-11-w11-moved-to-github.html) including all revision history.
+This fork is maintained separately from the original project at
+[wfjm/w11](https://github.com/wfjm/w11).
 
 ### <a id="sysreq">System requirements</a>
   
@@ -78,6 +81,8 @@ distributions should be straightforward.
 
 - for doxygen documentation an up-to-date installation of doxygen is
   required, version 1.8.3.1 or later.
+
+For native macOS support software setup, see [INSTALL_macos.md](INSTALL_macos.md).
 
 
 ### <a id="envvar">Set up environment variables</a>

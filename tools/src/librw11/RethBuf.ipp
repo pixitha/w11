@@ -14,6 +14,8 @@
   \brief   Implemenation (inline) of RethBuf.
 */
 
+#include <cstdint>
+
 #include "RethTools.hpp"
 
 // all method definitions in namespace Retro

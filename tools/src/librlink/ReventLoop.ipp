@@ -11,6 +11,8 @@
 // 2013-01-11   473   1.0    Initial version
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of class ReventLoop.
 */

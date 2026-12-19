@@ -15,6 +15,8 @@
 // 2013-01-12   474   0.5    First draft
 // ---------------------------------------------------------------------------
 
+#include <cstdint>
+
 /*!
   \brief   Implemenation (inline) of RlinkServer.
 */

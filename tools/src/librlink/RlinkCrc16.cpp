@@ -11,6 +11,8 @@
   \brief   Implemenation of class RlinkCrc16.
  */
 
+#include <cstdint>
+
 #include "RlinkCrc16.hpp"
 
 using namespace std;

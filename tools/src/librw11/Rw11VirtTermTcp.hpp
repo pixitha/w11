@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11VirtTermTcp
 #define included_Retro_Rw11VirtTermTcp 1
 
+#include <cstdint>
+
 #include <deque>
 
 #include "Rw11VirtTerm.hpp"

@@ -18,6 +18,8 @@
 #ifndef included_Retro_Rw11UnitStream
 #define included_Retro_Rw11UnitStream 1
 
+#include <cstdint>
+
 #include "Rw11VirtStream.hpp"
 
 #include "Rw11UnitVirt.hpp"

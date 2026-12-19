@@ -17,6 +17,7 @@
   \brief   Implemenation of Rw11Rdma.
 */
 
+#include <cstdint>
 #include <algorithm>
 #include <functional>
 
