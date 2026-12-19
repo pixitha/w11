@@ -15,6 +15,7 @@
 #ifndef included_Retro_Rw11VirtDiskBuffer
 #define included_Retro_Rw11VirtDiskBuffer 1
 
+#include <cstddef>
 #include <cstdint>
 #include <vector>
 
@@ -23,13 +24,13 @@ namespace Retro {
   class Rw11VirtDiskBuffer {
     public:
 
-      explicit      Rw11VirtDiskBuffer(size_t blksize);
+      explicit      Rw11VirtDiskBuffer(std::size_t blksize);
                    ~Rw11VirtDiskBuffer();
 
       void          Read(uint8_t* data);
       void          Write(const uint8_t* data);
 
-      size_t        BlockSize() const;
+      std::size_t   BlockSize() const;
       uint8_t*      Data();
       const uint8_t* Data() const;
       uint32_t      NWrite() const;

@@ -17,7 +17,7 @@ namespace Retro {
 //------------------------------------------+-----------------------------------
 //! FIXME_docs
 
-inline size_t Rw11VirtDiskBuffer::BlockSize() const
+inline std::size_t Rw11VirtDiskBuffer::BlockSize() const
 {
   return fBuf.size();
 }

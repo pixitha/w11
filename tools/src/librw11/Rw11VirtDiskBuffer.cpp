@@ -28,7 +28,7 @@ namespace Retro {
 //------------------------------------------+-----------------------------------
 //! Default constructor
 
-Rw11VirtDiskBuffer::Rw11VirtDiskBuffer(size_t blksize)
+Rw11VirtDiskBuffer::Rw11VirtDiskBuffer(std::size_t blksize)
   : fBuf(blksize, 0),
     fNWrite(0)
 {}
