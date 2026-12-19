@@ -23,7 +23,7 @@ working directory with the name represented as `<install-dir>`
 
 - to download the repository
 
-        git clone https://github.com/wfjm/w11
+        git clone https://github.com/pixitha/w11.git
 
 - use the latest snapshop under `master`
 
@@ -45,6 +45,8 @@ Prior to October 2016, the project was maintained on
 [OpenCores](http://opencores.org) as project
 [w11](http://opencores.org/project,w11). In October 2016 the repository was
 [moved from OpenCores to GitHub](https://wfjm.github.io/blogs/w11/2016-12-11-w11-moved-to-github.html) including all revision history.
+This fork is maintained separately from the original project at
+[wfjm/w11](https://github.com/wfjm/w11).
 
 ### <a id="sysreq">System requirements</a>
   

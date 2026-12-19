@@ -1,8 +1,12 @@
 # w11: PDP 11/70 CPU and SoC
 
-[![ci](https://github.com/wfjm/w11/workflows/ci/badge.svg)](https://github.com/wfjm/w11/actions/workflows/ci.yml)
-[![Coverity Status](https://scan.coverity.com/projects/16546/badge.svg?flat=1)](https://scan.coverity.com/projects/wfjm-w11)
-[![Commits since latest release](https://img.shields.io/github/commits-since/wfjm/w11/latest.svg?longCache=true)](https://github.com/wfjm/w11/releases)
+[![ci](https://github.com/pixitha/w11/actions/workflows/ci.yml/badge.svg)](https://github.com/pixitha/w11/actions/workflows/ci.yml)
+
+This is Pixitha's development fork of [wfjm/w11](https://github.com/wfjm/w11).
+It retains the W11 PDP-11/70 system and adds native macOS support for the Rlink
+host software, along with build portability updates. A Tang Nano 20K port is
+planned; its Gowin feasibility build has not started. Changes in this fork are
+developed independently from the original project.
 
 ### Overview
 The project contains the VHDL code for a **complete DEC PDP-11 system**:
@@ -22,7 +26,7 @@ and a rather complete set of UNIBUS peripherals
 [DEUNA](http://www.bitsavers.org/pdf/dec/unibus/EK-DEUNA-TM-PRE_TechMan_Dec82.pdf)),
 and last but not least a cache and memory controllers for SRAM, PSRAM and
 SDRAM (via Xilinx MIG core).
-The design is **FPGA proven**, runs currently on Digilent
+The upstream W11 design is **FPGA proven** and is documented to run on Digilent
 [Arty A7](rtl/sys_gen/w11a/arty/README.md),
 [Basys3](rtl/sys_gen/w11a/basys3/README.md),
 [Cmod A7](rtl/sys_gen/w11a/cmoda7/README.md),
@@ -45,7 +49,8 @@ For more information look into:
   [overall architecture](https://wfjm.github.io/home/w11/impl/architecture.html).
 - w11 project [blog](https://wfjm.github.io/blogs/w11/).
 - [change log](doc/CHANGELOG.md)
-  and [installation notes](doc/INSTALL.md).
+  and [installation notes](doc/INSTALL.md), including the
+  [macOS host software guide](doc/INSTALL_macos.md).
 - guides to build bit files and test benches
   with [Xilinx Vivado](doc/README_buildsystem_Vivado.md)
   and [Xilinx ISE](doc/README_buildsystem_ISE.md).
@@ -66,14 +71,13 @@ the top-level directories are
 | [rtl](rtl)     | HDL sources (mostly VHDL) |
 | [tools](tools) | many tools |
 
-### Note on freecores/w11
-The [freecores team](http://freecores.github.io/) created in 2014 a
-copy of almost all OpenCores cores in Github under
-[freecores](https://github.com/freecores). This created
-[freecores/w11](https://github.com/freecores/w11)
-which is 
-[*outdated* and *not maintained*](https://github.com/freecores/w11/issues/1).
-***Only [wfjm/w11](https://github.com/wfjm/w11) is maintained***.
+### Fork relationship
+
+The original W11 project is maintained at [wfjm/w11](https://github.com/wfjm/w11).
+This repository is an independent fork for macOS support and ongoing
+portability work; it is not an official upstream release. The older
+[freecores/w11](https://github.com/freecores/w11) snapshot is unrelated to this
+fork and is [outdated](https://github.com/freecores/w11/issues/1).
 
 ### License
 This project is released under the 
