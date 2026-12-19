@@ -32,7 +32,11 @@
 #include <unistd.h>
 #include <termios.h>
 #include <sys/ioctl.h>
+#ifdef __APPLE__
+#include <IOKit/serial/ioss.h>
+#else
 #include <linux/serial.h>
+#endif
 
 #include "RlinkPortTerm.hpp"
 
@@ -98,6 +102,7 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
     if (baud=="57600"   || baud=="57k")   speed = B57600;
     if (baud=="115200"  || baud=="115k")  speed = B115200;
     if (baud=="230400"  || baud=="230k")  speed = B230400;
+#ifndef __APPLE__
     if (baud=="460800"  || baud=="460k")  speed = B460800;
     if (baud=="500000"  || baud=="500k")  speed = B500000;
     if (baud=="921600"  || baud=="921k")  speed = B921600;
@@ -109,6 +114,7 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
     if (baud=="3000000" || baud=="3000k" || baud=="3M") speed = B3000000;
     if (baud=="3500000" || baud=="3500k")               speed = B3500000;
     if (baud=="4000000" || baud=="4000k" || baud=="4M") speed = B4000000;
+#endif
 
     // now handle non-standart baud rates
     if (speed == B0) {
@@ -151,10 +157,16 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
     return false;
   }
 
+#ifndef __APPLE__
   struct serial_struct sioctl = {};
+#endif
   int cdivisor = 0;
   
   if (nsbaud != 0) {
+#ifdef __APPLE__
+    speed = B38400;
+    cdivisor = 1;
+#else
     if (::ioctl(fd, TIOCGSERIAL, &sioctl) < 0) {
       emsg.InitErrno("RlinkPortTerm::Open()", 
                      string("ioctl(TIOCGSERIAL) for '")+fUrl.Path()+"' failed: ",
@@ -165,6 +177,7 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
     double fcdivisor = double(sioctl.baud_base) / double(nsbaud);
     cdivisor = int(fcdivisor + 0.5);
     speed    = B38400;
+#endif
   }
 
   bool use_cts = fUrl.FindOpt("cts");
@@ -187,7 +200,9 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
                      CREAD |                // enable receiver
                      CLOCAL;                // ignore modem control
   if (use_cts) {
+#ifdef CRTSCTS
     fTiosNew.c_cflag |= CRTSCTS;            // enable hardware flow control
+#endif
   }
 
   fTiosNew.c_lflag = 0;
@@ -201,6 +216,14 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
   }
 
   if (cdivisor != 0) {
+#ifdef __APPLE__
+    speed_t custom_speed = speed_t(nsbaud);
+    if (::ioctl(fd, IOSSIOSPEED, &custom_speed) < 0) {
+      emsg.InitErrno("RlinkPortTerm::Open()", "ioctl(IOSSIOSPEED) failed: ", errno);
+      ::close(fd);
+      return false;
+    }
+#else
     sioctl.flags          |= ASYNC_SPD_CUST;
     sioctl.custom_divisor  = cdivisor;
     if (::ioctl(fd, TIOCSSERIAL, &sioctl) < 0) {
@@ -210,6 +233,7 @@ bool RlinkPortTerm::Open(const std::string& url, RerrMsg& emsg)
       ::close(fd);
       return false;
     }
+#endif
   }
 
   fTiosNew.c_cc[VEOF]   = 0;                // undef
@@ -368,6 +392,7 @@ void RlinkPortTerm::DumpTios(std::ostream& os, int ind, const std::string& name,
   if (speed == B57600)   baud =   57600;
   if (speed == B115200)  baud =  115200;
   if (speed == B230400)  baud =  230400;
+#ifndef __APPLE__
   if (speed == B460800)  baud =  460800;
   if (speed == B500000)  baud =  500000;
   if (speed == B921600)  baud =  921600;
@@ -379,6 +404,7 @@ void RlinkPortTerm::DumpTios(std::ostream& os, int ind, const std::string& name,
   if (speed == B3000000) baud = 3000000;
   if (speed == B3500000) baud = 3500000;
   if (speed == B4000000) baud = 4000000;
+#endif
   os << " speed: " << RosPrintf(baud, "d", 7);
   os << endl;
 

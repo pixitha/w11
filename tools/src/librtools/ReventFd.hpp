@@ -18,6 +18,10 @@
 #ifndef included_Retro_ReventFd
 #define included_Retro_ReventFd 1
 
+#ifdef __APPLE__
+#include <atomic>
+#endif
+
 #include "Rfd.hpp"
 
 namespace Retro {
@@ -26,12 +30,18 @@ namespace Retro {
     public:
                     ReventFd();
       explicit      ReventFd(const char* cnam);
+      virtual      ~ReventFd();
 
                     ReventFd(const ReventFd&) = delete;   // noncopyable 
       ReventFd&     operator=(const ReventFd&) = delete;  // noncopyable
 
       void          Signal(uint64_t val=1);
       uint64_t      Wait();
+    private:
+#ifdef __APPLE__
+      int           fWriteFd;
+      std::atomic<uint64_t> fPending;
+#endif
 };
   
 } // end namespace Retro

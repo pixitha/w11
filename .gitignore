@@ -17,3 +17,6 @@
 *.tmp
 *.log
 core
+
+# native build products
+/tools/lib/

@@ -10,11 +10,19 @@ proc tclLog args {
   puts {*}$args
 }
 
-pkg_mkIndex -verbose ../lib \
-            librlinktpp.so \
-            librusbtpp.so \
-            librutiltpp.so \
-            librwxxtpp.so
+if {$tcl_platform(os) eq "Darwin"} {
+  set f [open ../lib/pkgIndex.tcl w]
+  puts $f {package ifneeded rlinktpp 1.0.0 [list load [file join $dir librlinktpp.so] Rlinktpp]}
+  puts $f {package ifneeded rutiltpp 1.0.0 [list load [file join $dir librutiltpp.so] Rutiltpp]}
+  puts $f {package ifneeded rwxxtpp 1.0.0 [list load [file join $dir librwxxtpp.so] Rwxxtpp]}
+  close $f
+} else {
+  pkg_mkIndex -verbose ../lib \
+              librlinktpp.so \
+              librusbtpp.so \
+              librutiltpp.so \
+              librwxxtpp.so
+}
 #
 pkg_mkIndex -verbose exptest      *.tcl
 pkg_mkIndex -verbose exptest_rri  *.tcl

@@ -28,6 +28,9 @@ INCLFLAGS  = -I${RETROBASE}/tools/src -I${TCLINC}
 LDLIBS     = -lpthread 
 LDLIBS    += -L${TCLLIB} -l${TCLLIBNAME}
 LDLIBS    += -L${RETROBASE}/tools/lib -lrtcltools
+ifeq ($(shell uname -s),Darwin)
+LDLIBS    += -lrtools
+endif
 #
 # Object files to be included
 #

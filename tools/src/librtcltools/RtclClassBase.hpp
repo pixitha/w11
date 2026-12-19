@@ -18,6 +18,7 @@
 #define included_Retro_RtclClassBase 1
 
 #include "tcl.h"
+#include <string>
 
 namespace Retro {
 

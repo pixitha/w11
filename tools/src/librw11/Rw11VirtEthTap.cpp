@@ -26,7 +26,9 @@
 
 #include <sys/ioctl.h>
 #include <net/if.h>
+#ifndef __APPLE__
 #include <linux/if_tun.h>
+#endif
 
 #include <functional>
 
@@ -71,6 +73,11 @@ Rw11VirtEthTap::~Rw11VirtEthTap()
 
 bool Rw11VirtEthTap::Open(const std::string& url, RerrMsg& emsg)
 {
+#ifdef __APPLE__
+  (void)url;
+  emsg.Init("Rw11VirtEthTap::Open()", "TAP backend is Linux-only");
+  return false;
+#else
   if (!fUrl.Set(url, "", "tap", emsg)) return false;
   
   if (fUrl.Path().size() >= IFNAMSIZ-1) {
@@ -102,6 +109,7 @@ bool Rw11VirtEthTap::Open(const std::string& url, RerrMsg& emsg)
   Server().AddPollHandler(bind(&Rw11VirtEthTap::RcvPollHandler, this, _1), 
                           fFd, POLLIN);
   return true;
+#endif
 }
 
 //------------------------------------------+-----------------------------------

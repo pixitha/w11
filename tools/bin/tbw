@@ -291,7 +291,8 @@ if ($is_isim_run) {                         # handle for isim 'run all'
 
 } else {                                    # otherwise just exec
   # print  ($tb_code . " " . join(" ",@ARGV) . "\n");
-  exec $tb_code,@ARGV
+  my $exec_code = ($tb_code_path eq ".") ? "./$tb_code" : $tb_code;
+  exec $exec_code,@ARGV
     or bailout("failed to exec: $!");
 }
 

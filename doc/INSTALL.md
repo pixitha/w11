@@ -4,6 +4,7 @@
   
 - [Download](#user-content-download)
 - [System requirements](#user-content-sysreq)
+- [macOS support](INSTALL_macos.md)
 - [Set up environment variables](#user-content-envvar)
 - [Compile UNISIM/UNIMACRO/SIMPRIM libraries for GHDL](#user-content-ghdl-lib)
 - [Compile and install the support software](#user-content-build-tools)
@@ -78,6 +79,8 @@ distributions should be straightforward.
 
 - for doxygen documentation an up-to-date installation of doxygen is
   required, version 1.8.3.1 or later.
+
+For native macOS support software setup, see [INSTALL_macos.md](INSTALL_macos.md).
 
 
 ### <a id="envvar">Set up environment variables</a>

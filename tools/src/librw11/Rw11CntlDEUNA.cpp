@@ -697,18 +697,18 @@ void Rw11CntlDEUNA::Dump(std::ostream& os, int ind, const char* text,
      << "," << RosPrintf(fRxRingELen,"d", 3) << endl;
 
   os << bl << "  fMacDefault:      " 
-     << RosPrintf(fMacDefault,"x0",12)   << "  "
+     << RosPrintf(static_cast<unsigned long>(fMacDefault),"x0",12)   << "  "
      << RethTools::Mac2String(fMacDefault) << endl;
   os << bl << "  fMacList[0]:      " 
-     << RosPrintf(fMacList[0],"x0",12) << "  "
+     << RosPrintf(static_cast<unsigned long>(fMacList[0]),"x0",12) << "  "
      << RethTools::Mac2String(fMacList[0]) << endl;
   os << bl << "  fMacList[1]:      " 
-     << RosPrintf(fMacList[1],"x0",12)  << "  "
+     << RosPrintf(static_cast<unsigned long>(fMacList[1]),"x0",12)  << "  "
      << RethTools::Mac2String(fMacList[1]) << endl;
   os << bl << "  fMacastCnt:       " << RosPrintf(fMcastCnt,"d", 2) << endl;
   for (int i=0; i<fMcastCnt; i++) {
     os << bl << "  fMacList[" << RosPrintf(i,"d",2) << "]:    " 
-       << RosPrintf(fMacList[2+i],"x0",12)  << "  "
+       << RosPrintf(static_cast<unsigned long>(fMacList[2+i]),"x0",12)  << "  "
        << RethTools::Mac2String(fMacList[2+i]) << endl;
   }
   os << bl << "  fEtfEnable:       " << RosPrintf(fEtfEnable) << endl;

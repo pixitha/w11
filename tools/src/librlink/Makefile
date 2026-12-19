@@ -24,6 +24,10 @@ include ../checkpath_cpp.mk
 #
 INCLFLAGS  = -I${RETROBASE}/tools/src
 LDLIBS     = -lusb-1.0
+ifeq ($(shell uname -s),Darwin)
+INCLFLAGS += -I$(shell brew --prefix libusb)/include
+LDLIBS    += -L$(shell brew --prefix libusb)/lib
+endif
 LDLIBS    += -L${RETROBASE}/tools/lib -lrtools
 #
 # Object files to be included
